@@ -1,0 +1,7 @@
+# 瀏覽器設定檔（含登入 cookie 與密碼資料，勿上傳）
+chrome_profile/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
